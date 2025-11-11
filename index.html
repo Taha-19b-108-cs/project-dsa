@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Shop - Sell Your Products</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Merry Christmas Shop</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="cart-btn">Cart (<span id="cart-count">0</span>)</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Welcome to Our Christmas Shop</h2>
+        <p>Discover festive products perfect for the holiday season. Shop now and spread the joy!</p>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            <div class="product">
+                <div class="product-image" style="background-color: #ff0000;"></div>
+                <h3>Christmas Ornament</h3>
+                <p>A beautiful red ornament to decorate your tree.</p>
+                <p class="price">$15.99</p>
+                <button class="add-to-cart" data-product="Christmas Ornament" data-price="15.99">Add to Cart</button>
+            </div>
+            <div class="product">
+                <div class="product-image" style="background-color: #00ff00;"></div>
+                <h3>Festive Wreath</h3>
+                <p>Green wreath with holiday accents.</p>
+                <p class="price">$29.99</p>
+                <button class="add-to-cart" data-product="Festive Wreath" data-price="29.99">Add to Cart</button>
+            </div>
+            <div class="product">
+                <div class="product-image" style="background-color: #ffff00;"></div>
+                <h3>Snowflake Lights</h3>
+                <p>String lights shaped like snowflakes.</p>
+                <p class="price">$19.99</p>
+                <button class="add-to-cart" data-product="Snowflake Lights" data-price="19.99">Add to Cart</button>
+            </div>
+            <div class="product">
+                <div class="product-image" style="background-color: #ff69b4;"></div>
+                <h3>Gift Box Set</h3>
+                <p>Assorted gift boxes for wrapping presents.</p>
+                <p class="price">$12.99</p>
+                <button class="add-to-cart" data-product="Gift Box Set" data-price="12.99">Add to Cart</button>
+            </div>
+            <div class="product">
+                <div class="product-image" style="background-color: #800080;"></div>
+                <h3>Reindeer Figurine</h3>
+                <p>Cute reindeer decoration for your home.</p>
+                <p class="price">$24.99</p>
+                <button class="add-to-cart" data-product="Reindeer Figurine" data-price="24.99">Add to Cart</button>
+            </div>
+            <div class="product">
+                <div class="product-image" style="background-color: #ffa500;"></div>
+                <h3>Holiday Candle</h3>
+                <p>Scented candle with festive aroma.</p>
+                <p class="price">$9.99</p>
+                <button class="add-to-cart" data-product="Holiday Candle" data-price="9.99">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We are dedicated to bringing you the best Christmas products to make your holidays merry and bright. All products are carefully selected for quality and festivity.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@christmasshop.com</p>
+        <p>Phone: (123) 456-7890</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Christmas Shop. All rights reserved.</p>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <p id="cart-total">Total: $0.00</p>
+            <button id="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

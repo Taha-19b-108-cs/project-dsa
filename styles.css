@@ -1,0 +1,285 @@
+/* Christmas Theme Styles */
+body {
+    font-family: 'Mountains of Christmas', cursive;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #ffffff, #f0f8ff);
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(to right, #dc143c, #228b22);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 0 1rem;
+}
+
+nav a, nav button {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+nav a:hover, nav button:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="50%" font-size="20" fill="%23ffffff">❄</text></svg>') repeat;
+    background-size: 50px 50px;
+    padding: 4rem 2rem;
+    text-align: center;
+    color: #dc143c;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.products {
+    padding: 4rem 2rem;
+    background: #ffffff;
+}
+
+.products h2 {
+    text-align: center;
+    color: #228b22;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.product h3 {
+    color: #dc143c;
+    margin-bottom: 0.5rem;
+}
+
+.product p {
+    margin-bottom: 1rem;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #228b22;
+    margin-bottom: 1rem;
+}
+
+.add-to-cart {
+    background: #dc143c;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.add-to-cart:hover {
+    background: #b22222;
+}
+
+.about, .contact {
+    padding: 4rem 2rem;
+    background: #f0f8ff;
+    text-align: center;
+}
+
+.about h2, .contact h2 {
+    color: #228b22;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+footer {
+    background: linear-gradient(to right, #dc143c, #228b22);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: black;
+}
+
+#checkout-btn {
+    background: #228b22;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+#checkout-btn:hover {
+    background: #006400;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav li {
+        margin: 0.5rem 0;
+    }
+
+    .hero {
+        padding: 2rem 1rem;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .products {
+        padding: 2rem 1rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-content {
+        width: 90%;
+        margin: 20% auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .products h2, .about h2, .contact h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Snow Animation */
+@keyframes snow {
+    0% { transform: translateY(-100vh); }
+    100% { transform: translateY(100vh); }
+}
+
+.snowflake {
+    position: absolute;
+    top: -10px;
+    color: #ffffff;
+    font-size: 1rem;
+    animation: snow 10s linear infinite;
+    pointer-events: none;
+}
+
+.snowflake:nth-child(odd) {
+    animation-duration: 8s;
+    animation-delay: -2s;
+}
+
+.snowflake:nth-child(even) {
+    animation-duration: 12s;
+    animation-delay: -4s;
+}
